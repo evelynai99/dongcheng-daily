@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T11:03:56.899Z",
-  "updatedAtBeijing": "2026.12.08 19:03",
+  "updatedAt": "2026-12-09T11:46:24.679Z",
+  "updatedAtBeijing": "2026.12.09 19:46",
   "mode": "seed+near-90-day-list-harvest",
   "kind": "procurement",
   "districts": [
@@ -13,138 +13,138 @@
   "note": "每日自动从已配置来源抽取近90天可识别公告；政府网站结构不统一，未识别条目不写成官方值。",
   "items": [
     {
-      "id": "29fc7a0ce2dc04d9",
-      "date": "2026-12-08",
+      "id": "f641723f06cb4326",
+      "date": "2026-12-09",
       "district": "昌平区",
-      "title": "【市级】 [S110000A001035688013] 2026年铁路建设项目国铁集团管理的甲供物资第九批次招标公告",
+      "title": "【通州区】 [S110000A001045678001] 通州区翟减沟水环境综合整治与水生态修复项目(施工)招标公告",
       "summary": "工程建设与公共资源交易入口，需按昌平筛选",
       "type": "招标公告",
       "sourceName": "北京市公共资源交易服务平台",
       "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxggjtbyqs/20261208/5815993.html",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxggjtbyqs/20261209/5820494.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.875Z"
+      "capturedAt": "2026-12-09T11:46:24.657Z"
     },
     {
-      "id": "43e942e9031b59a5",
-      "date": "2026-12-08",
+      "id": "7333c1bcda9f9579",
+      "date": "2026-12-09",
       "district": "昌平区",
-      "title": "【市级】 [S110000A001037642032] 2026年铁路建设项目国铁集团管理的甲供物资第九批次招标公告",
+      "title": "【顺义区】 [S110000A001045207002] 顺义区新城特色居住区（11号地）土地一级开发项目双安北街（东段）、双安南街（东段）道路及配套市政管线工程（勘察）流标公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "废标流标",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxggjtbyqs/20261209/5820485.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.658Z"
+    },
+    {
+      "id": "4433311e2080fd0c",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【海淀区】 [S110000A001038027050] 海淀区温泉镇温泉村、白家疃村“三定三限三结合”定向安置房项目(4-7#居住公共服务设施等2项；4-1#住宅楼等22项；5-2#围墙等2",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "资格预审",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxggjtbyqs/20261209/5820366.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.658Z"
+    },
+    {
+      "id": "6e3514b166189463",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000A001040054026] 石家庄至雄安新区铁路改扩建石家庄动车所相关工程建管甲供物资2026年度第四批次（动车组运用、检修、检测设备）招标公告",
       "summary": "工程建设与公共资源交易入口，需按昌平筛选",
       "type": "招标公告",
       "sourceName": "北京市公共资源交易服务平台",
       "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxggjtbyqs/20261208/5815992.html",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxggjtbyqs/20261209/5820188.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.875Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
-      "id": "1ede33d8f7061e74",
-      "date": "2026-12-08",
+      "id": "91c28520e61a1782",
+      "date": "2026-12-09",
       "district": "昌平区",
-      "title": "【市级】 [S110000A001034582005] 2026年铁路建设项目国铁集团管理的甲供物资第九批次招标公告",
+      "title": "【顺义区】 [S110000A001045673001] T2行李后厅消防排烟增补项目施工资格预审公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "资格预审",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxggjtbyqs/20261209/5820137.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.658Z"
+    },
+    {
+      "id": "3d03fe530512f0f8",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【海淀区】 [S110000A001029470018] 海淀区“海淀北部地区整体开发”西北旺镇HD00-0402-0102地块(永丰产业基地)B1商业用地项目(商业办公楼等12项)精装修工程",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "资格预审",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxggjtbyqs/20261209/5820136.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.658Z"
+    },
+    {
+      "id": "8272231f42458514",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【海淀区】 [S110000A001039094010] 四季青镇西郊机场周边及沿线（西冉、田村、常青片区）城中村改造西冉田村安置房项目（C-01#住宅楼等32项）配电箱（柜）采购资格预审公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "资格预审",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxggjtbyqs/20261209/5820138.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.658Z"
+    },
+    {
+      "id": "4411aa3d31a40b6f",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000A001045675001] 承德工务段唐包线东梁隧道增设密井暗管降水工程施工总价承包招标公告",
       "summary": "工程建设与公共资源交易入口，需按昌平筛选",
       "type": "招标公告",
       "sourceName": "北京市公共资源交易服务平台",
       "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxggjtbyqs/20261208/5815991.html",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxggjtbyqs/20261209/5819911.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.875Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
-      "id": "1d66e4f60a45cfdd",
-      "date": "2026-12-08",
+      "id": "a8c4f9a0b75b9a4a",
+      "date": "2026-12-09",
       "district": "昌平区",
-      "title": "【大兴区】 [S110000A001042327043] 2026年铁路建设项目国铁集团管理的甲供物资第九批次招标公告",
+      "title": "【朝阳区】 [S110000A001025769011] 首都医科大学附属北京妇产医院新建变配电室工程（变配电室）施工资格预审公告",
       "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "招标公告",
+      "type": "资格预审",
       "sourceName": "北京市公共资源交易服务平台",
       "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxggjtbyqs/20261208/5815990.html",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjsgzgg/20261209/5819539.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.875Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
-      "id": "4ef19d907b8cb369",
-      "date": "2026-12-08",
+      "id": "6c8537846d796bc0",
+      "date": "2026-12-09",
       "district": "昌平区",
-      "title": "【市级】 [S110000A001042416018] 2026年铁路建设项目国铁集团管理的甲供物资第九批次招标公告",
+      "title": "【顺义区】 [S110000A001045656001] 顺义区新国展天北路地下通道工程项目（初步设计、施工图设计）（初步设计、施工图设计）更正公告",
       "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "招标公告",
+      "type": "变更更正",
       "sourceName": "北京市公共资源交易服务平台",
       "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxggjtbyqs/20261208/5815989.html",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjsgzgg/20261209/5819608.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.875Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
-      "id": "f6465c70a86081e7",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【市级】 [S110000A001044637004] 2026年铁路建设项目国铁集团管理的甲供物资第九批次招标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "招标公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxggjtbyqs/20261208/5815988.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.875Z"
-    },
-    {
-      "id": "aac38eedb18418c7",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【市级】 [S110000A001039779011] 2026年铁路建设项目国铁集团管理的甲供物资第九批次招标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "招标公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxggjtbyqs/20261208/5815987.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.875Z"
-    },
-    {
-      "id": "2909d5afac86ed80",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【市级】 [S110000A001038389024] 2026年铁路建设项目国铁集团管理的甲供物资第九批次招标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "招标公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxggjtbyqs/20261208/5815986.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.875Z"
-    },
-    {
-      "id": "d327f6a7d4e68e39",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【市级】 [S110000A001029112025] 2026年铁路建设项目国铁集团管理的甲供物资第九批次招标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "招标公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxggjtbyqs/20261208/5815985.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.875Z"
-    },
-    {
-      "id": "ca4ee68e89f7bd79",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【市级】 [S110000A001021911050] 2026年铁路建设项目国铁集团管理的甲供物资第九批次招标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "招标公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxggjtbyqs/20261208/5815984.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.875Z"
-    },
-    {
-      "id": "c849e332321ff631",
-      "date": "2026-12-08",
+      "id": "c43b09c83dec7782",
+      "date": "2026-12-09",
       "district": "昌平区",
       "title": "【密云区】 [S110000A001045589001] 燕落寨110千伏输变电工程（变电站土建）施工资格预审公告",
       "summary": "工程建设与公共资源交易入口，需按昌平筛选",
@@ -153,115 +153,167 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjsgzgg/20261207/5814412.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
-      "id": "28cdd8116ae9fe12",
-      "date": "2026-12-08",
+      "id": "2352417b6411f699",
+      "date": "2026-12-09",
       "district": "昌平区",
-      "title": "【朝阳区】 [S110000A001045267001] 朝阳区北苑(北京市鼓楼食品机械公司仓库）1-8幢、11-13幢平房内外装修工程（亿客隆数字科技产业园）中标候选人公示",
+      "title": "【大兴区】 [S110000A001034850060] 北京大兴国际机场临空经济区（北京部分）起步区一期安置房及非经营性配套设施项目（DX12-0103-065地块）（065-1#住宅楼等1",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "采购招标",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjszsgs/20261209/5816628.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.658Z"
+    },
+    {
+      "id": "3dbef24e8e743399",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【西城区】 [S110000A001044985001] 1#住宅楼等9 项（小西天危房改建）园林景观工程(室外道路、绿化、照明、喷灌、标识工程、信报箱)中标候选人公示",
       "summary": "工程建设与公共资源交易入口，需按昌平筛选",
       "type": "中标成交",
       "sourceName": "北京市公共资源交易服务平台",
       "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbhxrgs/20261208/5815892.html",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbhxrgs/20261209/5820426.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
-      "id": "46026163a0cdc903",
-      "date": "2026-12-08",
+      "id": "c116f2bc2c9dfd50",
+      "date": "2026-12-09",
       "district": "昌平区",
-      "title": "【怀柔区】 [S110000A001033516005] 人类器官生理病理模拟装置国家重大科技基础设施项目（科研建筑等9项）风冷热泵机组、低温制冷风冷热泵机组中标候选人公示",
+      "title": "【平谷区】 [S110000A001042364003] 京平高速马坊联络线下穿工程（监理）中标候选人公示",
       "summary": "工程建设与公共资源交易入口，需按昌平筛选",
       "type": "中标成交",
       "sourceName": "北京市公共资源交易服务平台",
       "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbhxrgs/20261208/5815836.html",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbhxrgs/20261209/5820427.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
-      "id": "904805fbd4044597",
-      "date": "2026-12-08",
+      "id": "fb7b2a51dc67332c",
+      "date": "2026-12-09",
       "district": "昌平区",
-      "title": "【朝阳区】 [S110000A001038533009] 朝阳区东风乡苇西安置房项目（1#住宅楼等 19 项）-保温材料中标候选人公示",
+      "title": "【昌平区】 [S110000A001045053001] 北京师范大学昌平校园F区1号教学科研楼、9号教学科研楼项目中标候选人公示",
       "summary": "工程建设与公共资源交易入口，需按昌平筛选",
       "type": "中标成交",
       "sourceName": "北京市公共资源交易服务平台",
       "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbhxrgs/20261208/5815796.html",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbhxrgs/20261209/5820374.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
-      "id": "b6f0a25c1c172d3d",
-      "date": "2026-12-08",
+      "id": "bd316094722b151a",
+      "date": "2026-12-09",
       "district": "昌平区",
-      "title": "【海淀区】 [S110000A001039542014] 四季青镇西郊机场周边及沿线（西山片区）城中村改造西山安置房项目（D-01#住宅楼等31项）配电箱（柜）采购中标候选人公示",
+      "title": "【大兴区】 [S110000A001043681005] 大兴区榆垡镇DX09-1301-6105地块F81集体产业用地项目中标候选人公示",
       "summary": "工程建设与公共资源交易入口，需按昌平筛选",
       "type": "中标成交",
       "sourceName": "北京市公共资源交易服务平台",
       "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbhxrgs/20261208/5815793.html",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbhxrgs/20261209/5820316.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
-      "id": "ae26891fd01d230e",
-      "date": "2026-12-08",
+      "id": "73fae3bf2d45dabf",
+      "date": "2026-12-09",
       "district": "昌平区",
-      "title": "【昌平区】 [S110000A001042005007] 昌平新城东区双营西路（景昌街-昌崔路）道路及管线工程中标候选人公示",
+      "title": "【大兴区】 [S110000A001040110003] 环宇东四路（景盛中街～景盛南四街）道路工程拆改移通信工程施工中标候选人公示",
       "summary": "工程建设与公共资源交易入口，需按昌平筛选",
       "type": "中标成交",
       "sourceName": "北京市公共资源交易服务平台",
       "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbhxrgs/20261208/5815795.html",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbhxrgs/20261209/5820194.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
-      "id": "b742bc350c2a9766",
-      "date": "2026-12-08",
+      "id": "143df4a0d32e7a8b",
+      "date": "2026-12-09",
       "district": "昌平区",
-      "title": "【密云区】 [S110000A001044799001] 密云东部区域养老服务中心建设工程项目中标候选人公示",
+      "title": "【大兴区】 [S110000A001045236001] 北京大兴国际机场临空经济区非保税物流区二期元平南路(规划绿带-广运大街)、畅达街(永兴河北路-元平北路)电力工程中标候选人公示",
       "summary": "工程建设与公共资源交易入口，需按昌平筛选",
       "type": "中标成交",
       "sourceName": "北京市公共资源交易服务平台",
       "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbhxrgs/20261208/5815794.html",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbhxrgs/20261209/5820493.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
-      "id": "51e3498a06fd38f8",
-      "date": "2026-12-08",
+      "id": "f26375dbb7a3cae2",
+      "date": "2026-12-09",
       "district": "昌平区",
-      "title": "【昌平区】 [S110000A001045214001] 昌平区公共卫生服务大厦能源站项目中标候选人公示",
+      "title": "【顺义区】 [S110000A001045512002] 北京市顺义区杨镇2026年高标准农田建设项目（三标段）中标候选人公示",
       "summary": "工程建设与公共资源交易入口，需按昌平筛选",
       "type": "中标成交",
       "sourceName": "北京市公共资源交易服务平台",
       "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbhxrgs/20261208/5815672.html",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbhxrgs/20261209/5820312.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
-      "id": "e979eceb61216ba7",
-      "date": "2026-12-08",
+      "id": "c37e5f7e0d9464e0",
+      "date": "2026-12-09",
       "district": "昌平区",
-      "title": "【西城区】 [S110000A001039021116] 第三批央企在京老旧小区综合整治项目（标包三百一十）（西城区广外街道）工程总承包（EPC）中标候选人公示",
+      "title": "【海淀区】 [S110000A001041939004] 北京市海淀区宝山村棚户区改造平衡资金地块（二期）项目HD00-1412-0017地块二类城镇住宅用地项目（1#住宅楼等31项）精装修工",
       "summary": "工程建设与公共资源交易入口，需按昌平筛选",
       "type": "中标成交",
       "sourceName": "北京市公共资源交易服务平台",
       "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbhxrgs/20261208/5815861.html",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbhxrgs/20261209/5819947.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
-      "id": "6e3d5a73017a2927",
-      "date": "2026-12-08",
+      "id": "dca9969dca3dd8a7",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【朝阳区】 [S110000A001038484105] 第二批央企在京老旧小区综合整治项目（标包二百九十九）（朝阳区呼家楼街道）工程总承包（EPC）中标候选人公示",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbhxrgs/20261209/5819922.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.658Z"
+    },
+    {
+      "id": "7fba6aeba3ef3c86",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【朝阳区】 [S110000A001040633015] 红领巾桥区积水点治理工程10千伏外部供电工程施工中标候选人公示",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbhxrgs/20261209/5819881.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.658Z"
+    },
+    {
+      "id": "2d7bbcd8a238e76f",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【昌平区】 [S110000A001044658002] 北京大学冰球馆工程拟定中标人公示",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjszbyx/20261209/5816574.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.658Z"
+    },
+    {
+      "id": "945fc5270c47ddad",
+      "date": "2026-12-09",
       "district": "昌平区",
       "title": "【朝阳区】 [S110000A001044820003] 垡头西路(祁家庄东路-垡头南路)道路及配套市政管线工程2#标段拟定中标人公示",
       "summary": "工程建设与公共资源交易入口，需按昌平筛选",
@@ -270,7 +322,839 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjszbyx/20261208/5815090.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
+    },
+    {
+      "id": "fa139e84278ebfa9",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【海淀区】 [S110000A001034472013] 北京市海淀区西北旺镇永丰产业基地（新）HD00-0403-001地块F3其他类多功能用地项目（001-01商业办公楼等8项）园林绿化工",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261209/5820241.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "04e764dff68a92ab",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【西城区】 [S110000A001041479007] 六铺炕二巷一号院(北京中油宾馆)安全隐患治理工程精装修工程中标结果公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261209/5820189.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "70de780d7fc687a9",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【大兴区】 [S110000A001040404003] 大兴区榆垡镇生活垃圾转运站及环卫停车场工程中标结果公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261209/5820190.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "89aeb4453d56e3c7",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000A001045162001] 临哈铁路额济纳至哈密段扩能改造工程甘新省界至哈密段国铁集团管理甲供物资(轨道结构材料、通信设备器材、信号设备器材、牵引变电设备器材、接触",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261209/5819962.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "74c6a15f0f94cec4",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000A001044524003] 黔桂铁路广西段增建二线工程中标结果公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261209/5819960.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "6a154a53e6e41f31",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000A001044524003] 黔桂铁路广西段增建二线工程中标结果公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261209/5819958.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "f296231b77eb113b",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000A001044524003] 黔桂铁路广西段增建二线工程中标结果公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261209/5819929.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "33dbc1a9f73d687f",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000A001044524003] 黔桂铁路广西段增建二线工程中标结果公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261209/5819964.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "29558ff5e5a66614",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【海淀区】 [S110000A001044254005] 清华大学科学博物馆及服务配套楼项目室外工程终止招标公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "招标公告",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjszzgg/20261208/5815361.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "6f1cc5c32997b619",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【通州区】 [S110000A001044744001] 智汇园三期配套设施改造提升项目室外景观及园林绿化工程施工合同",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "合同公告",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjshtgs/20261209/5820462.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "01dc85dd99a47c72",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000A001043812003] 2026年六环路（京哈高速-潞苑北大街）道路、桥梁、隧道定期检测项目合同公示",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "合同公告",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjshtgs/20261209/5820389.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "6476e9b4e2a5d292",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【怀柔区】 [S110000A001045128001] 怀柔区2027年山区森林健康经营林木抚育工程设计设计合同",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "合同公告",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjshtgs/20261209/5819925.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "5337633c7ef1323e",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【顺义区】 [S110000A001044469002] 南彩镇望渠村供水管网改造工程合同公示",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "合同公告",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjshtgs/20261209/5820135.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "b9482d038828e044",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【顺义区】 [S110000A001045020001] 顺义区小东河大秦铁路北段湖滨带生态修复项目施工二标段合同公示",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "合同公告",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjshtgs/20261208/5816139.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "7e5caef15bbbf51c",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000C005115694001] 社保、企业与电子数据审计项目审计服务采购项目03包竞争性磋商公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "竞争性磋商",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxcggg/20261209/5820472.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "8a7c313a5c754462",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【西城区】 [S110000C005116554001] 2027年度社区工作者工作日午餐项目竞争性磋商公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "竞争性磋商",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxcggg/20261209/5820447.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "10862360bcf7f46e",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【朝阳区】 [S110000C005116551001] 场馆中心餐饮服务项目竞争性磋商公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "竞争性磋商",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxcggg/20261209/5820445.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "5bb3b571ed583aa4",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【朝阳区】 [S110000C005116553001] 朝阳区体育场馆中心2027年办公区物业管理服务项目竞争性磋商公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "竞争性磋商",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxcggg/20261209/5820451.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "f5e632228db74762",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000C005116550001] 信息化基础设施网络运维保障服务公开招标公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "招标公告",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxcggg/20261209/5820450.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "be938cf38ad76c9f",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【朝阳区】 [S110000C005116549001] 场馆中心非办公区物业管理服务竞争性磋商公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "竞争性磋商",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxcggg/20261209/5820376.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "4ffe4751e0d3a0f2",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000C005116552001] 2027年北京市交通委员会通州公路分局食堂整体外包项目公开招标公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "招标公告",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxcggg/20261209/5820446.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "5b43d3927133f58a",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【海淀区】 [S110000C005102910011] 教委其他教职工经费其他服务采购项目公开招标公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "招标公告",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxcggg/20261209/5820234.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "ead0caa0cd5c854d",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000C005116262001] 北京市少年宫2027年保安服务更正公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "变更更正",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgzsx/20261209/5820499.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "4e1cbdb7896fa816",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000C005078857003] 浅层地热能利用监测站点运行维护其他自动化仪表采购项目竞争性磋商公告更正公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "变更更正",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgzsx/20261209/5820452.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "acc1a36adb060223",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000C005046924007] 浅层地热能利用监测站点运行维护计算机设备维修和保养服务采购项目竞争性磋商公告更正公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "变更更正",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgzsx/20261209/5820431.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "5ac1b9eb6e830fb5",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【平谷区】 [S110000C005115410001] 标准化装备建设项目公开招标公告更正公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "变更更正",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgzsx/20261209/5819923.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "8fce5724f5d553ed",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【平谷区】 [S110000C005116515001] 平谷区档案馆新馆2026年日常运营费物业管理服务采购项目竞争性磋商公告更正公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "变更更正",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgzsx/20261209/5819924.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.660Z"
+    },
+    {
+      "id": "e16a0df2535a236d",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【通州区】 [S110000C005115828001] 通州区市场监督管理局2027年餐饮服务项目更正公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "变更更正",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgzsx/20261209/5819902.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.660Z"
+    },
+    {
+      "id": "a0751e89d89f5ecb",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【朝阳区】 [S110000C005116503001] 机构运转维护八十睿德物业管理服务采购项目竞争性磋商公告更正公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "变更更正",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgzsx/20261209/5819786.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.660Z"
+    },
+    {
+      "id": "20f0d5b6dc270caf",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000C005116482001] 北京安贞医院辅助类医用设备购置项目公开招标公告更正公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "变更更正",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgzsx/20261208/5815850.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.660Z"
+    },
+    {
+      "id": "3f418456878836eb",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000C005115127001] 基层统一应用系统建设项目（软件部分）01：基层统一应用系统建设中标公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbjggg/20261209/5820498.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.660Z"
+    },
+    {
+      "id": "d831a825c91102a4",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000C005115694001] 社保、企业与电子数据审计项目审计服务采购项目01包、02包成交公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbjggg/20261209/5820469.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.660Z"
+    },
+    {
+      "id": "837c4d53386ed042",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000C005115694001] 社保、企业与电子数据审计项目审计服务采购项目03包终止公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "采购招标",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbjggg/20261209/5820444.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.660Z"
+    },
+    {
+      "id": "671d66388d7aa86b",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000C005114306001] 耳研所改革与发展试剂采购项目试剂1、试剂4中标公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbjggg/20261209/5820372.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.660Z"
+    },
+    {
+      "id": "223e454ff239d6ae",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【门头沟区】 [S110000C005115102001] 医疗服务与保障能力提升(医疗卫生机构能力建设、卫生健康人才培养)其他医疗设备采购项目废标公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "废标流标",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbjggg/20261209/5820215.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.660Z"
+    },
+    {
+      "id": "2563f9ace2cf748b",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000C005115049001] 建国门办公区消防控制室值机成交公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbjggg/20261209/5820373.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.660Z"
+    },
+    {
+      "id": "42e297a062678ed3",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000C005115075001] 开发区生态环境领域数据分析项目中标公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbjggg/20261209/5820220.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.660Z"
+    },
+    {
+      "id": "c78daf106da51bb7",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000C005115545001] 北京市军队离休退休干部安立休养所军休服务管理机构用房保障经费（中央）-办公楼外立面安全隐患消除和室内外设施维修工程项目成交公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbjggg/20261209/5820219.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.660Z"
+    },
+    {
+      "id": "c0551862c9f916cb",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 [S110000C005115544001] 北京市军队离休退休干部安立休养所军休服务管理机构用房保障经费（中央）-综合楼、军休驿站提质增效适老化改造工程项目成交公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbjggg/20261209/5820222.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.660Z"
+    },
+    {
+      "id": "4ea26d0180e3ba4a",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "北京市建设工程交易系统服务器和数据库运维服务项目（2027年度）采购比选公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "采购招标",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/bxggqt/20261206/5813889.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.661Z"
+    },
+    {
+      "id": "0557a0d0fe0e33e2",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 北京第二外国语学院+2027年+校园互联网出口采购项目招标公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "招标公告",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/xmcgzbgg/20261208/5815867.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.662Z"
+    },
+    {
+      "id": "f5d74a7d63493e3b",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 北京农业职业学院2027-2029年香山、北苑、清河校区物业保障服务采购项目招标公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "招标公告",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/xmcgzbgg/20261208/5815684.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.662Z"
+    },
+    {
+      "id": "cdb6cea7f46fd6a2",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 北京市社科活动中心2027年专项物业费物业管理服务采购项目中标结果公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/xmcgzbjj/20261209/5820154.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.662Z"
+    },
+    {
+      "id": "c8962c17bfe29b54",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 总队2026年公务用车购置项目中标结果公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/xmcgzbjj/20261209/5820149.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.662Z"
+    },
+    {
+      "id": "afd40eee83ee5805",
+      "date": "2026-12-09",
+      "district": "昌平区",
+      "title": "【市级】 北京市科学技术研究院+2026年+货物采购软件+2026年科研院能力提升软件采购项目中标结果公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/xmcgzbjj/20261207/5814574.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.662Z"
+    },
+    {
+      "id": "99545adc22bbf440",
+      "date": "2026-12-09",
+      "district": "东城区",
+      "title": "内部比选公告",
+      "summary": "政府采购、招标及公告线索",
+      "type": "采购招标",
+      "sourceName": "东城区通知公告",
+      "sourceType": "官方",
+      "url": "https://www.bjdch.gov.cn/zwgk/tzgg/202612/t20261209_4979461.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.651Z"
+    },
+    {
+      "id": "9347d3a5bbf2b1a9",
+      "date": "2026-12-09",
+      "district": "东城区",
+      "title": "内部比选结果网上公示",
+      "summary": "政府采购、招标及公告线索",
+      "type": "采购招标",
+      "sourceName": "东城区通知公告",
+      "sourceType": "官方",
+      "url": "https://www.bjdch.gov.cn/zwgk/tzgg/202612/t20261209_4979456.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.651Z"
+    },
+    {
+      "id": "76e6b30fa2bd4ac5",
+      "date": "2026-12-09",
+      "district": "东城区",
+      "title": "内部比选结果网上公示",
+      "summary": "政府采购、招标及公告线索",
+      "type": "采购招标",
+      "sourceName": "东城区通知公告",
+      "sourceType": "官方",
+      "url": "https://www.bjdch.gov.cn/zwgk/tzgg/202612/t20261209_4979447.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.651Z"
+    },
+    {
+      "id": "3e16d0bf11f173aa",
+      "date": "2026-12-09",
+      "district": "东城区",
+      "title": "2027年度王府井地区管委会机关食堂管理服务比选公告",
+      "summary": "政府采购、招标及公告线索",
+      "type": "采购招标",
+      "sourceName": "东城区通知公告",
+      "sourceType": "官方",
+      "url": "https://www.bjdch.gov.cn/zwgk/tzgg/202612/t20261209_4979345.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.651Z"
+    },
+    {
+      "id": "5a25f77777139f27",
+      "date": "2026-12-09",
+      "district": "东城区",
+      "title": "2027年度王府井地区管委会机关办公楼物业管理服务项目内部比选公告",
+      "summary": "政府采购、招标及公告线索",
+      "type": "采购招标",
+      "sourceName": "东城区通知公告",
+      "sourceType": "官方",
+      "url": "https://www.bjdch.gov.cn/zwgk/tzgg/202612/t20261209_4979315.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.651Z"
+    },
+    {
+      "id": "fd1ac3afdc88ba73",
+      "date": "2026-12-09",
+      "district": "东城区",
+      "title": "2027年和谐婚姻家庭建设项目比选公告",
+      "summary": "政府采购、招标及公告线索",
+      "type": "采购招标",
+      "sourceName": "东城区通知公告",
+      "sourceType": "官方",
+      "url": "https://www.bjdch.gov.cn/zwgk/tzgg/202612/t20261208_4976593.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.651Z"
+    },
+    {
+      "id": "8c3be89815fcca8e",
+      "date": "2026-12-09",
+      "district": "东城区",
+      "title": "内部比选公告",
+      "summary": "政府采购、招标及公告线索",
+      "type": "采购招标",
+      "sourceName": "东城区通知公告",
+      "sourceType": "官方",
+      "url": "https://www.bjdch.gov.cn/zwgk/tzgg/202612/t20261208_4976557.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.651Z"
+    },
+    {
+      "id": "b968823f95bc1e79",
+      "date": "2026-12-09",
+      "district": "东城区",
+      "title": "【东城区】 [S110000A001045674001] 北京市第一七一中学（革新里校区）改扩建工程施工资格预审公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "资格预审",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxggjtbyqs/20261209/5820407.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.658Z"
+    },
+    {
+      "id": "0df11849fe4e7b49",
+      "date": "2026-12-09",
+      "district": "东城区",
+      "title": "【海淀区】 [S110000A001045676001] 学院南路办公区（A）区更新改造工程施工资格预审公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "资格预审",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxggjtbyqs/20261209/5820367.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.658Z"
+    },
+    {
+      "id": "71e4bf345d672591",
+      "date": "2026-12-09",
+      "district": "房山区",
+      "title": "【市级】 [S110000P001035056] 房山区良乡大学城拓展东区2号地土地一级开发项目（房山区良乡大学城拓展东区2号地土地一级开发项目物华东路、韶华东路和景辰西街代征道路工程及雨水、",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "变更更正",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjszbjh/20261209/5819915.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.657Z"
+    },
+    {
+      "id": "cc9fcebe23e58517",
+      "date": "2026-12-09",
+      "district": "房山区",
+      "title": "【市级】 [S110000P001035055] 房山区良乡大学城拓展东区2号地土地一级开发项目（房山区良乡大学城拓展东区2号地土地一级开发项目物华东路、韶华东路和景辰西街代征道路工程及雨水、",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "变更更正",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjszbjh/20261209/5819914.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.657Z"
+    },
+    {
+      "id": "10fd19f16df19a88",
+      "date": "2026-12-09",
+      "district": "房山区",
+      "title": "【西城区】 [S110000A001039023125] 第三批央企在京老旧小区综合整治项目（标包一百七十二）（西城区天桥街道、陶然亭街道）工程总承包（EPC）中标结果公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "中标成交",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261209/5820463.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.658Z"
+    },
+    {
+      "id": "56e0e37ffd566c70",
+      "date": "2026-12-09",
+      "district": "石景山区",
+      "title": "石景山医院高质量发展建设项目补助资金其他医疗设备采购项目公开招标公告",
+      "summary": "招标采购入口",
+      "type": "招标公告",
+      "sourceName": "石景山区公共资源交易",
+      "sourceType": "官方",
+      "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccg/7472.jhtml",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.654Z"
+    },
+    {
+      "id": "70d7855398a2ed18",
+      "date": "2026-12-09",
+      "district": "石景山区",
+      "title": "衙门口配套小学及培智学校教育教学设施设备配备项目触控一体机采购项目（第一包：多媒体教学设备/二次招标）公开招标公告",
+      "summary": "招标采购入口",
+      "type": "招标公告",
+      "sourceName": "石景山区公共资源交易",
+      "sourceType": "官方",
+      "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccg/7471.jhtml",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.654Z"
+    },
+    {
+      "id": "6308967463cedbfc",
+      "date": "2026-12-09",
+      "district": "石景山区",
+      "title": "北京市石景山区消防救援支队2026年度灭火救援装备采购项目(一次重新招标)公开招标公告",
+      "summary": "招标采购入口",
+      "type": "招标公告",
+      "sourceName": "石景山区公共资源交易",
+      "sourceType": "官方",
+      "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccg/7468.jhtml",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.654Z"
+    },
+    {
+      "id": "58b44f0e444aa70f",
+      "date": "2026-12-09",
+      "district": "石景山区",
+      "title": "【石景山区】 [S110000C005116557001] 鲁谷街道综合文化中心2027年度物业运维项目竞争性磋商公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "竞争性磋商",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxcggg/20261209/5820449.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "ff8aff8de191ba2d",
+      "date": "2026-12-09",
+      "district": "石景山区",
+      "title": "【怀柔区】 [S110000C005116555001] 其他资金支出其他医疗卫生服务采购项目公开招标公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "招标公告",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxcggg/20261209/5820448.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.659Z"
+    },
+    {
+      "id": "05d763e05ba0017f",
+      "date": "2026-12-09",
+      "district": "石景山区",
+      "title": "【市级】 北京市石景山区人民法院2027年物业管理服务项目招标公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "招标公告",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/xmcgzbgg/20261209/5820141.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.662Z"
+    },
+    {
+      "id": "40f250ae2303b94a",
+      "date": "2026-12-09",
+      "district": "石景山区",
+      "title": "【市级】 北京市少年宫2027年物业服务采购项目招标公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "招标公告",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/xmcgzbgg/20261209/5820140.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "4aa104eaea1cf53f",
@@ -283,7 +1167,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjszbyx/20261208/5815089.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
       "id": "5ffeac03dcd0801e",
@@ -296,124 +1180,33 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjszbyx/20261205/5813230.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
-      "id": "9b230fab1edaf63b",
+      "id": "135a18fd530f2d0f",
       "date": "2026-12-08",
       "district": "昌平区",
-      "title": "【丰台区】 [S110000A001044196101] 第五批央企在京老旧小区综合整治项目（F标包四十二）（丰台区看丹街道）工程总承包（EPC）中标结果公告",
+      "title": "【顺义区】 [S110000A001045020001] 顺义区小东河大秦铁路北段湖滨带生态修复项目施工一标段合同公示",
       "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
+      "type": "合同公告",
       "sourceName": "北京市公共资源交易服务平台",
       "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261208/5815948.html",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjshtgs/20261208/5816140.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.659Z"
     },
     {
-      "id": "bfafa04f07560abb",
+      "id": "ce3cea59b3535a68",
       "date": "2026-12-08",
       "district": "昌平区",
-      "title": "【丰台区】 [S110000A001045136002] 南中轴大红门地区博物馆群一期公共空间（共享序厅、文博合院）建设项目中标结果公告",
+      "title": "【顺义区】 [S110000A001045020002] 顺义区小东河大秦铁路北段湖滨带生态修复项目监理合同公示",
       "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
+      "type": "合同公告",
       "sourceName": "北京市公共资源交易服务平台",
       "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261208/5815995.html",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjshtgs/20261208/5816046.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
-    },
-    {
-      "id": "5b5360cf4ffaa034",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【丰台区】 [S110000A001045136001] 南中轴大红门地区博物馆群一期公共空间（共享序厅、文博合院）建设项目土护降工程中标结果公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261208/5815866.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
-    },
-    {
-      "id": "1fefb04eaeea7644",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【市级】 [S110000A001045408001] 新建北塘西铁路综合货场工程施工总价承包中标结果公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261208/5815856.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
-    },
-    {
-      "id": "729061c61145d421",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【市级】 [S110000A001045408002] 新建北塘西铁路综合货场工程施工监理中标结果公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261208/5815688.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
-    },
-    {
-      "id": "f785c56cb6929bad",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【市级】 [S110000A001045411001] 滨海北站站台雨棚屋面板和钢结构大修工程施工总价承包中标结果公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261208/5815758.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
-    },
-    {
-      "id": "62cd91392c2e78ea",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【市级】 [S110000A001045412001] 京沪高铁天津西站站台屏更新改造工程施工总价承包中标结果公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261208/5815694.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
-    },
-    {
-      "id": "21283438b139e6f9",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【昌平区】 [S110000A001045066001] 中关村生命科学园三期花园街区项目一标段中标结果公示",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261208/5815687.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
-    },
-    {
-      "id": "91d888fa9d001ffd",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【海淀区】 [S110000A001044254005] 清华大学科学博物馆及服务配套楼项目室外工程终止招标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "招标公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjszzgg/20261208/5815361.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.659Z"
     },
     {
       "id": "1d7217f878fbd89d",
@@ -426,7 +1219,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjshtgs/20261208/5816045.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
+      "capturedAt": "2026-12-09T11:46:24.659Z"
     },
     {
       "id": "77fab2b2d0b11eff",
@@ -439,358 +1232,20 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjshtgs/20261207/5814830.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
+      "capturedAt": "2026-12-09T11:46:24.659Z"
     },
     {
-      "id": "a345efd7187f49cc",
+      "id": "117ab9914e368a42",
       "date": "2026-12-08",
       "district": "昌平区",
-      "title": "【市级】 [S110000C005116495001] 北京市市场监督管理局2027-2028年北京市流通环节专项及风险抽检项目公开招标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "招标公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxcggg/20261208/5816089.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "cb0d6a764eaafbdc",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【丰台区】 [S110000C005116492001] 2027T民生实事及基层建设-环境整治经费其他生态环境治理服务采购项目（1包）竞争性磋商公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "竞争性磋商",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxcggg/20261208/5816041.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "24593bd67347e842",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【丰台区】 [S110000C005116492001] 2027T民生实事及基层建设-环境整治经费其他生态环境治理服务采购项目（2包）竞争性磋商公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "竞争性磋商",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxcggg/20261208/5816038.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "937aaece50d833fd",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【市级】 [S110000C005116491001] 北方工业大学关键矿产界面科学研究平台建设项目公开招标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "招标公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxcggg/20261208/5816039.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "24da159e78660cd8",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【西城区】 [S110000C005114979001] 执法办案管理中心医疗服务采购项目公开招标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "招标公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxcggg/20261208/5816042.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "3e19cf7c16de4c0b",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【西城区】 [S110000C005114978001] 西城区看守所拘留所医疗服务采购项目公开招标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "招标公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxcggg/20261208/5816040.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "e1aaa83ae82ae5a4",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【市级】 [S110000C005116493001] 2027-2028年北京市餐饮环节专项及风险抽检项目公开招标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "招标公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxcggg/20261208/5816044.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "6d2d33ce4559b5b2",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【市级】 [S110000C005116490001] 北京第二外国语学院+2027年+校园互联网出口采购项目招标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "招标公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxcggg/20261208/5816043.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "a15bb5b7d4cd84c1",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【市级】 [S110000C005116482001] 北京安贞医院辅助类医用设备购置项目公开招标公告更正公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "变更更正",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxgzsx/20261208/5815850.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "91e77ddf4aedd87c",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【市级】 [S110000C005086735003] 北京大运河博物馆（首都博物馆东馆）消防维保服务项目更正公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "变更更正",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxgzsx/20261208/5815682.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "ce76d0ee9288222d",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【朝阳区】 [S110000C005116426001] 北京市朝阳区第二实验小学物业管理服务采购项目更正公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "变更更正",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxgzsx/20261208/5815629.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "58d00c1a899413d6",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【门头沟区】 [S110000C005115795001] 2027年度环卫中心垃圾粪便处理设施环境监测项目更正公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "变更更正",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxgzsx/20261208/5815614.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "0edbe044b7ae5e50",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【海淀区】 [S110000C005115697001] 学院路街道2027年接诉即办服务外包项目更正公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "变更更正",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxgzsx/20261208/5815546.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "ed3ef476c016962b",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【市级】 [S110000C005115594001] 北京市政府投资基金绩效评价服务竞争性磋商公告更正公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "变更更正",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxgzsx/20261208/5815445.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "56cde7e05dbdefab",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【丰台区】 [S110000C005116306001] 丰台区看守所大院电力增容项目竞争性磋商公告更正公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "变更更正",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxgzsx/20261208/5815391.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "faee5d7a61e22ab7",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【市级】 [S110000C005113339002] 北京市属医院2026年医用设备集中带量采购内镜组（第1、7包）中标公告",
+      "title": "【市级】 [S110000C005115127001] 基层统一应用系统建设项目（软件部分）02：监理服务中标公告",
       "summary": "工程建设与公共资源交易入口，需按昌平筛选",
       "type": "中标成交",
       "sourceName": "北京市公共资源交易服务平台",
       "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbjggg/20261208/5816109.html",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbjggg/20261209/5820497.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "e4379f35cf788126",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【大兴区】 [S110000C005115158001] 2027年综治指挥中心职工食堂承包服务项目废标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "废标流标",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbjggg/20261208/5816031.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "6605479d691c0b39",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【昌平区】 [S110000C005115539001] 十三陵镇人民政府2027年编外用工劳务派遣项目成交公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbjggg/20261208/5815884.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "212ab30f1dae26d0",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【海淀区】 [S110000C005115092001] 海淀区一体化综合监管平台项目中标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbjggg/20261208/5815890.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "fcf6f0fbb16e0e6f",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【昌平区】 [S110000C005115575001] 物业费2-北京市昌平区水务局院内食堂2027年食堂运行管理集中带量采购成交公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbjggg/20261208/5815888.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "6331a470e5e7f1db",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【昌平区】 [S110000C005115511001] 区治超专项经费项目成交公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbjggg/20261208/5815876.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "1e0cb95dac636e8a",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【市级】 [S110000C005115134001] 城市维护类项目-经开区大气污染精细化治理中标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbjggg/20261208/5815885.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "2a1157d85b58cca9",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【大兴区】 [S110000C005114253001] 提前下达2026年农业农村改革发展专项转移支付资金-农产品质量安全监管能力和水平提升项目（02）中标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbjggg/20261208/5815874.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "5d432547ada30c4b",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【顺义区】 [S110000C005114840001] 2026-2027年张镇城市管理服务保障项目中标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbjggg/20261208/5815882.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "fd913716dde119d5",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【市级】 [S110000C005115178001] 非机动车治理中标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbjggg/20261208/5815891.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "046ff1e930cac389",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "北京市建设工程交易系统服务器和数据库运维服务项目（2027年度）采购比选公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "采购招标",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/bxggqt/20261206/5813889.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.878Z"
-    },
-    {
-      "id": "743c51a013018d10",
-      "date": "2026-12-08",
-      "district": "昌平区",
-      "title": "【市级】 北京农业职业学院2027-2029年香山、北苑、清河校区物业保障服务采购项目招标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "招标公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/xmcgzbgg/20261208/5815684.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.660Z"
     },
     {
       "id": "5ea49fb278ea1821",
@@ -803,7 +1258,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgzbgg/20261208/5815681.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "bbb41747930974bd",
@@ -816,7 +1271,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgzbgg/20261207/5814573.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "323ab9aca952dbb2",
@@ -829,7 +1284,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgzbgg/20261207/5814493.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "7aca3d72fc260cb3",
@@ -842,7 +1297,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgfzbgg/20261113/5786600.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "fe515d2e853ab531",
@@ -855,33 +1310,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgfzbgg/20261022/5757988.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
-    },
-    {
-      "id": "3bd2e459ff572e95",
-      "date": "2026-12-08",
-      "district": "东城区",
-      "title": "2027年和谐婚姻家庭建设项目比选公告",
-      "summary": "政府采购、招标及公告线索",
-      "type": "采购招标",
-      "sourceName": "东城区通知公告",
-      "sourceType": "官方",
-      "url": "https://www.bjdch.gov.cn/zwgk/tzgg/202612/t20261208_4976593.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.870Z"
-    },
-    {
-      "id": "eae9658dcf240304",
-      "date": "2026-12-08",
-      "district": "东城区",
-      "title": "内部比选公告",
-      "summary": "政府采购、招标及公告线索",
-      "type": "采购招标",
-      "sourceName": "东城区通知公告",
-      "sourceType": "官方",
-      "url": "https://www.bjdch.gov.cn/zwgk/tzgg/202612/t20261208_4976557.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.870Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "62d5fce45e72df06",
@@ -894,7 +1323,7 @@
       "sourceType": "官方",
       "url": "https://www.bjdch.gov.cn/zwgk/tzgg/202612/t20261208_4976549.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.870Z"
+      "capturedAt": "2026-12-09T11:46:24.651Z"
     },
     {
       "id": "58c88f96c960afd1",
@@ -907,7 +1336,7 @@
       "sourceType": "官方",
       "url": "https://www.bjdch.gov.cn/zwgk/tzgg/202612/t20261208_4976533.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.870Z"
+      "capturedAt": "2026-12-09T11:46:24.651Z"
     },
     {
       "id": "208ce900372dea39",
@@ -920,46 +1349,7 @@
       "sourceType": "官方",
       "url": "https://www.bjdch.gov.cn/zwgk/tzgg/202612/t20261208_4975652.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.870Z"
-    },
-    {
-      "id": "49bb5305d0338a79",
-      "date": "2026-12-08",
-      "district": "东城区",
-      "title": "【西城区】 [S110000A001039021118] 第三批央企在京老旧小区综合整治项目(标包三百一十)(西城区广外街道)工程总承包(EPC)中标候选人公示",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbhxrgs/20261208/5815973.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
-    },
-    {
-      "id": "31876b44db9784f4",
-      "date": "2026-12-08",
-      "district": "东城区",
-      "title": "【东城区】 [S110000C005071716006] 教育系统综合定额（初中）物业管理服务采购项目公开招标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "招标公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxcggg/20261208/5816088.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "b17a2b429097b6ba",
-      "date": "2026-12-08",
-      "district": "东城区",
-      "title": "【市级】 [S110000C005116494001] 2027年政务新媒体短视频制作项目公开招标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "招标公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxcggg/20261208/5816090.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
+      "capturedAt": "2026-12-09T11:46:24.651Z"
     },
     {
       "id": "29f952440204dc62",
@@ -972,7 +1362,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxgzsx/20261208/5815797.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
+      "capturedAt": "2026-12-09T11:46:24.660Z"
     },
     {
       "id": "da9fc59893820850",
@@ -985,20 +1375,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxgzsx/20261208/5815798.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "c817ff963ba57265",
-      "date": "2026-12-08",
-      "district": "石景山区",
-      "title": "北京市石景山区消防救援支队2026年度灭火救援装备采购项目(一次重新招标)公开招标公告",
-      "summary": "招标采购入口",
-      "type": "招标公告",
-      "sourceName": "石景山区公共资源交易",
-      "sourceType": "官方",
-      "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccg/7468.jhtml",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.872Z"
+      "capturedAt": "2026-12-09T11:46:24.660Z"
     },
     {
       "id": "acff1e0881a0f0c2",
@@ -1011,7 +1388,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccg/7466.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.872Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "8c9fb92958fe584a",
@@ -1024,20 +1401,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccg/7462.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.872Z"
-    },
-    {
-      "id": "188cef2c8bcb52d5",
-      "date": "2026-12-08",
-      "district": "石景山区",
-      "title": "【顺义区】 [S110000A001044059002] 北京市顺义区M15号线河东站A地块土地一级开发项目SY00-3101-0037地块二类城镇住宅用地项目-地基与基础处理工程中标结果公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261208/5816047.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "a74aa2532f90045a",
@@ -1050,7 +1414,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjsgzgg/20261207/5814182.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
       "id": "8994cd0140689f5e",
@@ -1063,7 +1427,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjsgzgg/20261207/5814181.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
       "id": "e03f8f61672c6704",
@@ -1076,33 +1440,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjsgzgg/20261204/5812240.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
-    },
-    {
-      "id": "3ed84893b3bfc901",
-      "date": "2026-12-07",
-      "district": "昌平区",
-      "title": "【大兴区】 [S110000A001036314011] 永定河卢梁段综合提升工程(大兴段)地上通信线杆及线路改移项目（施工）合同公示",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "合同公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjshtgs/20261207/5814168.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "f400b20a645c93dd",
-      "date": "2026-12-07",
-      "district": "昌平区",
-      "title": "【昌平区】 [S110000A001044943001] 北京市昌平区森林防火基础设施建设工程（三期）（一标段）施工施工合同",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "合同公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjshtgs/20261204/5812587.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
       "id": "d924975022a94466",
@@ -1115,7 +1453,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgzbgg/20261207/5814492.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "ab80af61359908d5",
@@ -1128,20 +1466,20 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgzbgg/20261207/5814491.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
-      "id": "1971f797a39085e8",
+      "id": "587b802714457d18",
       "date": "2026-12-07",
       "district": "昌平区",
-      "title": "【市级】 北京农业职业学院2027-2029年长阳校区物业保障服务采购项目招标公告",
+      "title": "【市级】 《北京工作》2027年度印刷服务采购项目磋商公告",
       "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "招标公告",
+      "type": "竞争性磋商",
       "sourceName": "北京市公共资源交易服务平台",
       "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/xmcgzbgg/20261207/5814490.html",
+      "url": "https://ggzyfw.beijing.gov.cn/xmcgfzbgg/20261208/5815848.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "a8b746d72272359d",
@@ -1154,7 +1492,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgzbjj/20261204/5812222.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "1438a71ecfc159d1",
@@ -1167,7 +1505,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgzbjj/20261204/5812157.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "07e817d79ef8dbfc",
@@ -1180,7 +1518,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgfbgg/20261201/5807750.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.663Z"
     },
     {
       "id": "6bbfed73037194c0",
@@ -1193,59 +1531,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgfbgg/20261130/5806777.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
-    },
-    {
-      "id": "3affa20ecd5650ef",
-      "date": "2026-12-07",
-      "district": "东城区",
-      "title": "《东城区城市管理指挥中心系统支撑安全运维服务》比选公告",
-      "summary": "政府采购、招标及公告线索",
-      "type": "采购招标",
-      "sourceName": "东城区通知公告",
-      "sourceType": "官方",
-      "url": "https://www.bjdch.gov.cn/zwgk/tzgg/202612/t20261207_4973085.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.870Z"
-    },
-    {
-      "id": "5bf72e2edfd986a4",
-      "date": "2026-12-07",
-      "district": "东城区",
-      "title": "《东城区城市管理指挥中心网格化信息系统地理空间数据运维服务》比选公告",
-      "summary": "政府采购、招标及公告线索",
-      "type": "采购招标",
-      "sourceName": "东城区通知公告",
-      "sourceType": "官方",
-      "url": "https://www.bjdch.gov.cn/zwgk/tzgg/202612/t20261207_4973083.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.870Z"
-    },
-    {
-      "id": "93cb12d951331ef9",
-      "date": "2026-12-07",
-      "district": "东城区",
-      "title": "《东城区城市管理指挥中心城管通套餐费及 移动专线线路租用项目》比选公告",
-      "summary": "政府采购、招标及公告线索",
-      "type": "采购招标",
-      "sourceName": "东城区通知公告",
-      "sourceType": "官方",
-      "url": "https://www.bjdch.gov.cn/zwgk/tzgg/202612/t20261207_4973070.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.870Z"
-    },
-    {
-      "id": "ec3a5ccc2ea12f3d",
-      "date": "2026-12-07",
-      "district": "东城区",
-      "title": "【东城区】 [S110000A001045300002] 前门大街及东片保护整治项目B16地块(办公、110KV变电站等)（监理）中标候选人公示",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbhxrgs/20261208/5816103.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.663Z"
     },
     {
       "id": "5d8145e55cdbba90",
@@ -1258,33 +1544,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccg/7458.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.872Z"
-    },
-    {
-      "id": "94e3c9ff8f001b63",
-      "date": "2026-12-07",
-      "district": "石景山区",
-      "title": "【市级】 北京市石景山区人民检察院2027年物业管理服务项目招标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "招标公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/xmcgzbgg/20261207/5814489.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
-    },
-    {
-      "id": "d378713529420ac4",
-      "date": "2026-12-07",
-      "district": "石景山区",
-      "title": "【市级】 局第二幼儿园2027年物业管理服务项目招标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "招标公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/xmcgzbgg/20261204/5812260.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "b1a679c1ef34ac8c",
@@ -1297,7 +1557,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/bxggqt/20260923/5726220.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.878Z"
+      "capturedAt": "2026-12-09T11:46:24.661Z"
     },
     {
       "id": "972badd219aa982a",
@@ -1310,7 +1570,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/bxggqt/20260923/5726119.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.878Z"
+      "capturedAt": "2026-12-09T11:46:24.661Z"
     },
     {
       "id": "4990651cd58a757a",
@@ -1323,7 +1583,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjszbyx/20261203/5810033.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
       "id": "d9bd6d376799af0c",
@@ -1336,7 +1596,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjsgzgg/20261204/5811905.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
       "id": "d4eca648ecfcab93",
@@ -1349,46 +1609,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjsgzgg/20261203/5810785.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
-    },
-    {
-      "id": "181543176d30065b",
-      "date": "2026-12-04",
-      "district": "昌平区",
-      "title": "【市级】 [S110000A001044837001] 干细胞产业化基地项目（一期）园林景观工程（施工）施工合同",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "合同公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjshtgs/20261204/5811837.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "c2f8664e10ed1e3c",
-      "date": "2026-12-04",
-      "district": "昌平区",
-      "title": "【昌平区】 [S110000A001044154001] 昌平区崔村镇百千工程风貌绿化提升项目（设计）设计合同",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "合同公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjshtgs/20261204/5811751.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "b4e440f9eb871df4",
-      "date": "2026-12-04",
-      "district": "昌平区",
-      "title": "【市级】 《北京工作》2027年度印刷服务采购项目磋商公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "竞争性磋商",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/xmcgfzbgg/20261208/5815848.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
       "id": "d4028e9f2c80d829",
@@ -1401,7 +1622,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgzbjj/20261204/5812154.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "26de8980e1533811",
@@ -1414,7 +1635,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgzbjj/20261203/5810778.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "9ed6e14a9edd1755",
@@ -1427,33 +1648,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgzbjj/20261203/5810774.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
-    },
-    {
-      "id": "531ad93c6b7409d6",
-      "date": "2026-12-04",
-      "district": "房山区",
-      "title": "【房山区】 [S110000A001045008001] 2025年铁路沿线绿化提升工程（长阳镇）施工合同",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "合同公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjshtgs/20261204/5812010.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
-    },
-    {
-      "id": "ee0d020fbbbba286",
-      "date": "2026-12-04",
-      "district": "房山区",
-      "title": "【大兴区】 [S110000A001044336002] 新凤河郊野公园全龄友好公园改造提升项目（施工）施工合同",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "合同公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjshtgs/20261204/5812011.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.877Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "e1de70ec5a850d3e",
@@ -1466,33 +1661,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccg/7454.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.872Z"
-    },
-    {
-      "id": "c6d49d931bc283ae",
-      "date": "2026-12-04",
-      "district": "石景山区",
-      "title": "石景山医院高质量发展建设项目补助资金其他医疗设备采购项目(一次重新招标)公开招标公告",
-      "summary": "招标采购入口",
-      "type": "招标公告",
-      "sourceName": "石景山区公共资源交易",
-      "sourceType": "官方",
-      "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccg/7453.jhtml",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.872Z"
-    },
-    {
-      "id": "4557170042da6bbd",
-      "date": "2026-12-04",
-      "district": "石景山区",
-      "title": "金顶街街道2027年开展环境综合治理及执法辅助保障工作竞争性磋商公告",
-      "summary": "招标采购入口",
-      "type": "竞争性磋商",
-      "sourceName": "石景山区公共资源交易",
-      "sourceType": "官方",
-      "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccg/7452.jhtml",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.872Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "0f1829b425494109",
@@ -1505,7 +1674,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzcgz/7388.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.872Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "34f42e2455f56320",
@@ -1518,7 +1687,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjsgzgg/20261203/5810621.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
       "id": "b3788bc0122f3e68",
@@ -1531,20 +1700,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjsgzgg/20261203/5810555.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
-    },
-    {
-      "id": "ccc953b22a29292d",
-      "date": "2026-12-03",
-      "district": "昌平区",
-      "title": "【市级】 [S110000A001045591002] 新建黔江至吉首铁路重庆段施工招标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "招标公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjsgzgg/20261201/5808222.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
       "id": "3e4378a32c666436",
@@ -1557,7 +1713,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjszbyx/20261203/5810032.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
       "id": "ce87a9125068f12e",
@@ -1570,7 +1726,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjszbyx/20261203/5810031.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
       "id": "9af1e91640778fc3",
@@ -1583,7 +1739,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjszbyx/20261203/5810030.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
       "id": "5a6688312454a714",
@@ -1596,7 +1752,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcggzgg/20261202/5809278.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "1033d66d40875fee",
@@ -1609,7 +1765,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcggzgg/20261202/5809275.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "aeb6d1ab7c35eaea",
@@ -1622,20 +1778,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgzbjj/20261202/5809334.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
-    },
-    {
-      "id": "3d50dd37645ef02e",
-      "date": "2026-12-03",
-      "district": "昌平区",
-      "title": "【市级】 北京市殡葬服务中心2026-2027年度休养所物业管理服务采购项目中标结果公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/xmcgzbjj/20261201/5808042.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "7c0ec5c3844b7238",
@@ -1648,7 +1791,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjszbyx/20261202/5808864.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
       "id": "cd25e97f89de828a",
@@ -1661,7 +1804,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzcht/7438.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.873Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "595a8f092cfe3d1a",
@@ -1674,7 +1817,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/hyzx/20261119/5794410.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.875Z"
+      "capturedAt": "2026-12-09T11:46:24.657Z"
     },
     {
       "id": "7daa55f566cd3aaa",
@@ -1687,7 +1830,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/hyzx/20261106/5777398.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.875Z"
+      "capturedAt": "2026-12-09T11:46:24.657Z"
     },
     {
       "id": "eac13ae73ca951f5",
@@ -1700,7 +1843,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcggzgg/20261126/5803095.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "7d595b63ff61fe83",
@@ -1713,7 +1856,20 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcggzgg/20261112/5785131.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
+    },
+    {
+      "id": "c41bf694c4c904dc",
+      "date": "2026-12-02",
+      "district": "昌平区",
+      "title": "【市级】 总队2026年信创计算机终端采购项目废标公告",
+      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
+      "type": "废标流标",
+      "sourceName": "北京市公共资源交易服务平台",
+      "sourceType": "官方",
+      "url": "https://ggzyfw.beijing.gov.cn/xmcgfbgg/20261207/5814594.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-09T11:46:24.663Z"
     },
     {
       "id": "04432d7c1d524a9a",
@@ -1726,20 +1882,20 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjszbyx/20261202/5808863.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
-      "id": "9378ed13f8357ee1",
+      "id": "9229d2dcea6dc15c",
       "date": "2026-12-02",
       "district": "房山区",
-      "title": "【房山区】 [S110000A001045124002] 北京市房山区良乡大学城主园区FS00-0120-0029、0028地块二类城镇住宅用地、商业用地项目（1#-5#、8#、10#、11#",
+      "title": "【房山区】 [S110000A001039023126] 第三批央企在京老旧小区综合整治项目（标包一百七十三）（房山区河北镇）工程总承包（EPC）中标结果公告",
       "summary": "工程建设与公共资源交易入口，需按昌平筛选",
       "type": "中标成交",
       "sourceName": "北京市公共资源交易服务平台",
       "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjszbyx/20261202/5808862.html",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261209/5820486.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.658Z"
     },
     {
       "id": "3b7db738136fa159",
@@ -1752,46 +1908,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzcht/7360.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.873Z"
-    },
-    {
-      "id": "ef5edf95867c8bed",
-      "date": "2026-12-02",
-      "district": "石景山区",
-      "title": "【石景山区】 [S110000A001040656003] 第三批央企在京老旧小区综合整治项目（标包二百二十五）（石景山区八宝山街道）工程总承包（EPC）中标结果公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261208/5816100.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
-    },
-    {
-      "id": "066b90888be88ecf",
-      "date": "2026-12-01",
-      "district": "昌平区",
-      "title": "【西城区】 [S110000A001045622001] 北燃品牌形象文化展厅建设等3项施工资格预审公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "资格预审",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjsgzgg/20261201/5807941.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
-    },
-    {
-      "id": "c6f5c6c7325388ad",
-      "date": "2026-12-01",
-      "district": "昌平区",
-      "title": "【市级】 北京市监狱管理局清河分局柳林监狱2026-2027年度物业服务采购项目中标结果公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/xmcgzbjj/20261126/5803116.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "0b2c3d44920230c2",
@@ -1804,7 +1921,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgfbgg/20261120/5796880.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.663Z"
     },
     {
       "id": "01ee117c8a53070e",
@@ -1817,7 +1934,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgfbgg/20261026/5761927.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.663Z"
     },
     {
       "id": "67c45e9fe7ac4852",
@@ -1830,33 +1947,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcggzgg/20261030/5768630.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
-    },
-    {
-      "id": "65b7d9765c941cf1",
-      "date": "2026-11-26",
-      "district": "昌平区",
-      "title": "【市级】 规划大数据平台IT资源采购中标结果公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "中标成交",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/xmcgzbjj/20261125/5801747.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
-    },
-    {
-      "id": "a43f6d784710d825",
-      "date": "2026-11-25",
-      "district": "昌平区",
-      "title": "【市级】 总队2026年信创计算机终端采购项目废标公告",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "废标流标",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/xmcgfbgg/20261207/5814594.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "96cb364de9484673",
@@ -1869,20 +1960,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccj/7349.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.873Z"
-    },
-    {
-      "id": "df7203c4667d1d4e",
-      "date": "2026-11-20",
-      "district": "昌平区",
-      "title": "【顺义区】 [S110000A001045020002] 顺义区小东河大秦铁路北段湖滨带生态修复项目监理合同公示",
-      "summary": "工程建设与公共资源交易入口，需按昌平筛选",
-      "type": "合同公告",
-      "sourceName": "北京市公共资源交易服务平台",
-      "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/jyxxgcjshtgs/20261208/5816046.html",
-      "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.876Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "c6bf718947bba0c3",
@@ -1895,7 +1973,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzcgz/7355.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.872Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "6fb0f334fff11818",
@@ -1908,7 +1986,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/tzgg/20261109/5780292.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.875Z"
+      "capturedAt": "2026-12-09T11:46:24.657Z"
     },
     {
       "id": "21a03fc8310956ad",
@@ -1921,7 +1999,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzbhxrgs/7331.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.873Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "0ad4c21e7f98afa6",
@@ -1934,7 +2012,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/tzgg/20261016/5751232.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.875Z"
+      "capturedAt": "2026-12-09T11:46:24.657Z"
     },
     {
       "id": "5ac25ac549523ed6",
@@ -1947,7 +2025,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgxqgg/20261030/5767942.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.661Z"
     },
     {
       "id": "a891a2183b3389dc",
@@ -1960,7 +2038,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgxqgg/20260702/5606896.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.661Z"
     },
     {
       "id": "5b719c3ada072508",
@@ -1973,7 +2051,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgfzbgg/20260806/5658663.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "76cc1c95051a3d4c",
@@ -1986,7 +2064,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcggzgg/20261022/5757986.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "c0a8bc4318355527",
@@ -1999,7 +2077,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzcht/7282.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.873Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "45c1f71d960826c3",
@@ -2012,7 +2090,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzcgz/7344.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.873Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "65467b422d8d3342",
@@ -2025,7 +2103,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccj/7265.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.873Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "607cd216e1767f73",
@@ -2038,7 +2116,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzcgz/7333.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.873Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "444068f15cdd1235",
@@ -2051,7 +2129,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/hyzx/20261013/5744190.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.875Z"
+      "capturedAt": "2026-12-09T11:46:24.657Z"
     },
     {
       "id": "ebbf0ca42b46f5ef",
@@ -2064,7 +2142,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzcgz/7314.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.873Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "d7ecd977e0f9dd13",
@@ -2077,7 +2155,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzbhxrgs/7256.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.873Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "65e1c67d8aafcb4f",
@@ -2090,7 +2168,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcggzgg/20261013/5745184.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "90eb45e8a7ccbbaa",
@@ -2103,7 +2181,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccj/7405.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.873Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "3035ab8e64fe56bd",
@@ -2116,7 +2194,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgfbgg/20261021/5756337.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.880Z"
+      "capturedAt": "2026-12-09T11:46:24.663Z"
     },
     {
       "id": "8b4ae59bc66f2b0e",
@@ -2129,7 +2207,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgfbgg/20261016/5750684.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.880Z"
+      "capturedAt": "2026-12-09T11:46:24.663Z"
     },
     {
       "id": "940c5a81fb74f304",
@@ -2142,7 +2220,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcggzgg/20260930/5735284.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "507e72f9b8ebb292",
@@ -2155,7 +2233,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgfbgg/20261016/5750683.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.880Z"
+      "capturedAt": "2026-12-09T11:46:24.663Z"
     },
     {
       "id": "0a5302e1402d8823",
@@ -2168,7 +2246,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgfbgg/20261015/5748668.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.880Z"
+      "capturedAt": "2026-12-09T11:46:24.663Z"
     },
     {
       "id": "eb2ff257f0e558f2",
@@ -2181,7 +2259,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcgfbgg/20261014/5747107.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.880Z"
+      "capturedAt": "2026-12-09T11:46:24.663Z"
     },
     {
       "id": "469130fb88f93dac",
@@ -2194,7 +2272,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/zxjjktbx/20260529/5552070.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.878Z"
+      "capturedAt": "2026-12-09T11:46:24.661Z"
     },
     {
       "id": "b59c8ae90027f7c0",
@@ -2207,7 +2285,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxqtjygg/20260806/5658915.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.880Z"
+      "capturedAt": "2026-12-09T11:46:24.663Z"
     },
     {
       "id": "b28ab13f4cd89feb",
@@ -2220,7 +2298,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/hyzx/20260924/5727079.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.875Z"
+      "capturedAt": "2026-12-09T11:46:24.657Z"
     },
     {
       "id": "d87ff84de0d56d68",
@@ -2233,7 +2311,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/xmcggzgg/20260923/5725939.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "df4a611e904d481a",
@@ -2246,7 +2324,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzcht/7274.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.873Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "b3c3d82624943d0d",
@@ -2259,7 +2337,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzcht/7273.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.873Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "2a53296d8c361216",
@@ -2272,7 +2350,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzcht/7260.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.873Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "db60fa59336cd793",
@@ -2285,7 +2363,7 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/bxggqt/20260713/5621392.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.878Z"
+      "capturedAt": "2026-12-09T11:46:24.661Z"
     },
     {
       "id": "97fd0f6ff51f4a63",
@@ -2298,20 +2376,20 @@
       "sourceType": "官方",
       "url": "https://ggzyfw.beijing.gov.cn/bxggktbx/20260518/5534998.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.878Z"
+      "capturedAt": "2026-12-09T11:46:24.661Z"
     },
     {
-      "id": "c980007b2ce1457a",
+      "id": "b2da78b9cb4f2d3f",
       "date": "2026-09-23",
       "district": "昌平区",
-      "title": "【市级】 北京市科学技术研究院+2026年+货物采购软件+2026年科研院能力提升软件采购项目中标结果公告",
+      "title": "【市级】 北京市世界旅游城市发展中心2027-2028年国际交流与展示中心日常维护项目多功能会客大厅保障服务采购项目中标结果公告",
       "summary": "工程建设与公共资源交易入口，需按昌平筛选",
       "type": "中标成交",
       "sourceName": "北京市公共资源交易服务平台",
       "sourceType": "官方",
-      "url": "https://ggzyfw.beijing.gov.cn/xmcgzbjj/20261207/5814574.html",
+      "url": "https://ggzyfw.beijing.gov.cn/xmcgzbjj/20261209/5820179.html",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.879Z"
+      "capturedAt": "2026-12-09T11:46:24.662Z"
     },
     {
       "id": "3d7b6d33c35ebf98",
@@ -2324,7 +2402,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccj/7264.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.873Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "4ba82b65ea662f09",
@@ -2337,7 +2415,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccj/7177.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.873Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "b3bd16174b6ba1e0",
@@ -2350,7 +2428,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzbhxrgs/7376.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.873Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "fea4f95050f023b0",
@@ -2363,7 +2441,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzbhxrgs/7253.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.873Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     },
     {
       "id": "c26a86082c5a2fe0",
@@ -2376,7 +2454,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzbhxrgs/7172.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-08T11:03:56.873Z"
+      "capturedAt": "2026-12-09T11:46:24.654Z"
     }
   ]
 }
