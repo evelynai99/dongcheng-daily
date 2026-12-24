@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T06:20:47.359Z",
-  "updatedAtBeijing": "2026.12.23 14:20",
+  "updatedAt": "2026-12-24T06:29:48.302Z",
+  "updatedAtBeijing": "2026.12.24 14:29",
   "mode": "seed+near-90-day-list-harvest",
   "kind": "procurement",
   "districts": [
@@ -13,6 +13,32 @@
   "note": "每日自动从已配置来源抽取近90天可识别公告；政府网站结构不统一，未识别条目不写成官方值。",
   "items": [
     {
+      "id": "502e2fe70412f049",
+      "date": "2026-12-24",
+      "district": "石景山区",
+      "title": "衙门口配套中学建设工程配套市政工程（其他工程）中标公告",
+      "summary": "招标采购入口",
+      "type": "中标成交",
+      "sourceName": "石景山区公共资源交易",
+      "sourceType": "官方",
+      "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccj/7503.jhtml",
+      "confidence": "auto",
+      "capturedAt": "2026-12-24T06:29:48.258Z"
+    },
+    {
+      "id": "0fb49513683164b1",
+      "date": "2026-12-23",
+      "district": "东城区",
+      "title": "内部比选结果网上公示",
+      "summary": "政府采购、招标及公告线索",
+      "type": "采购招标",
+      "sourceName": "东城区通知公告",
+      "sourceType": "官方",
+      "url": "https://www.bjdch.gov.cn/zwgk/tzgg/202612/t20261223_5012525.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-24T06:29:48.256Z"
+    },
+    {
       "id": "308587e217a937ef",
       "date": "2026-12-23",
       "district": "石景山区",
@@ -23,7 +49,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccg/7506.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.257Z"
     },
     {
       "id": "d5efccf91a90c4e4",
@@ -36,7 +62,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccg/7505.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.257Z"
     },
     {
       "id": "7f0c29d2a33580b1",
@@ -49,7 +75,33 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccg/7504.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.257Z"
+    },
+    {
+      "id": "2ba6c17baed33ed9",
+      "date": "2026-12-22",
+      "district": "东城区",
+      "title": "关于征集东城区技术合同认定登记资料整理与咨询服务的比选通知",
+      "summary": "政府采购、招标及公告线索",
+      "type": "合同公告",
+      "sourceName": "东城区通知公告",
+      "sourceType": "官方",
+      "url": "https://www.bjdch.gov.cn/zwgk/tzgg/202612/t20261221_5007264.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-24T06:29:48.256Z"
+    },
+    {
+      "id": "daa4b257492c36d9",
+      "date": "2026-12-22",
+      "district": "东城区",
+      "title": "关于征集东城区高质量科技创新发展培训服务项目的比选通知",
+      "summary": "政府采购、招标及公告线索",
+      "type": "采购招标",
+      "sourceName": "东城区通知公告",
+      "sourceType": "官方",
+      "url": "https://www.bjdch.gov.cn/zwgk/tzgg/202612/t20261221_5007253.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-24T06:29:48.256Z"
     },
     {
       "id": "893daff2bc4eac75",
@@ -62,7 +114,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccg/7495.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.257Z"
     },
     {
       "id": "d7b5d8064c335c1f",
@@ -75,7 +127,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccj/7502.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.258Z"
     },
     {
       "id": "29c9548dbc011c9c",
@@ -88,7 +140,46 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccj/7485.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.258Z"
+    },
+    {
+      "id": "e3124a1550e54657",
+      "date": "2026-12-21",
+      "district": "密云区",
+      "title": "北京市统计局关于2026年公开遴选公务员拟遴...",
+      "summary": "北京市统计与发布入口",
+      "type": "采购招标",
+      "sourceName": "北京市统计局",
+      "sourceType": "官方",
+      "url": "https://tjj.beijing.gov.cn/zwgkai/tzgg/202612/t20261220_5005401.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-24T06:29:48.251Z"
+    },
+    {
+      "id": "11b14c2e0ed6ace9",
+      "date": "2026-12-18",
+      "district": "东城区",
+      "title": "内部比选公告",
+      "summary": "政府采购、招标及公告线索",
+      "type": "采购招标",
+      "sourceName": "东城区通知公告",
+      "sourceType": "官方",
+      "url": "https://www.bjdch.gov.cn/zwgk/tzgg/202612/t20261218_5001389.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-24T06:29:48.256Z"
+    },
+    {
+      "id": "4334bc0257d8bc26",
+      "date": "2026-12-18",
+      "district": "东城区",
+      "title": "内部比选结果网上公示",
+      "summary": "政府采购、招标及公告线索",
+      "type": "采购招标",
+      "sourceName": "东城区通知公告",
+      "sourceType": "官方",
+      "url": "https://www.bjdch.gov.cn/zwgk/tzgg/202612/t20261218_5001377.html",
+      "confidence": "auto",
+      "capturedAt": "2026-12-24T06:29:48.256Z"
     },
     {
       "id": "7ec1a511e6762e6e",
@@ -101,7 +192,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzbhxrgs/7496.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.258Z"
     },
     {
       "id": "6090e033904d93f2",
@@ -114,7 +205,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccg/7491.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.257Z"
     },
     {
       "id": "ce714d679f024211",
@@ -127,7 +218,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzbhxrgs/7487.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.301Z"
+      "capturedAt": "2026-12-24T06:29:48.258Z"
     },
     {
       "id": "d0262e971b7a552e",
@@ -140,7 +231,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccg/7490.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.257Z"
     },
     {
       "id": "93a8b894c0e1e92e",
@@ -153,7 +244,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccg/7486.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.257Z"
     },
     {
       "id": "e8c4f5e3e55abdc8",
@@ -166,7 +257,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzcgz/7388.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.257Z"
     },
     {
       "id": "b7c3f2a5586681ed",
@@ -179,7 +270,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccj/7405.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.258Z"
     },
     {
       "id": "2351f7854667c026",
@@ -192,7 +283,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzbhxrgs/7475.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.301Z"
+      "capturedAt": "2026-12-24T06:29:48.258Z"
     },
     {
       "id": "9a143602127dbcfd",
@@ -205,7 +296,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzbhxrgs/7376.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.301Z"
+      "capturedAt": "2026-12-24T06:29:48.258Z"
     },
     {
       "id": "cd25e97f89de828a",
@@ -218,7 +309,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzcht/7438.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.258Z"
     },
     {
       "id": "3b7db738136fa159",
@@ -231,7 +322,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzcht/7360.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.258Z"
     },
     {
       "id": "96cb364de9484673",
@@ -244,7 +335,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccj/7349.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.258Z"
     },
     {
       "id": "c6bf718947bba0c3",
@@ -257,7 +348,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzcgz/7355.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.257Z"
     },
     {
       "id": "21a03fc8310956ad",
@@ -270,7 +361,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzbhxrgs/7331.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.301Z"
+      "capturedAt": "2026-12-24T06:29:48.258Z"
     },
     {
       "id": "c0a8bc4318355527",
@@ -283,7 +374,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzcht/7282.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.258Z"
     },
     {
       "id": "45c1f71d960826c3",
@@ -296,7 +387,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzcgz/7344.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.257Z"
     },
     {
       "id": "65467b422d8d3342",
@@ -309,7 +400,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccj/7265.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.258Z"
     },
     {
       "id": "607cd216e1767f73",
@@ -322,7 +413,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzcgz/7333.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.257Z"
     },
     {
       "id": "ebbf0ca42b46f5ef",
@@ -335,7 +426,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzcgz/7314.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.257Z"
     },
     {
       "id": "d7ecd977e0f9dd13",
@@ -348,20 +439,20 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzbhxrgs/7256.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.301Z"
+      "capturedAt": "2026-12-24T06:29:48.258Z"
     },
     {
-      "id": "b1e6e2687595ef46",
+      "id": "addad96fe3ebfa53",
       "date": "2026-10-29",
       "district": "石景山区",
-      "title": "衙门口配套中学建设工程配套市政工程（其他工程）中标公告",
+      "title": "青年人才创新创业基地周边环境整治提升工程中标公告",
       "summary": "招标采购入口",
       "type": "中标成交",
       "sourceName": "石景山区公共资源交易",
       "sourceType": "官方",
-      "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccj/7503.jhtml",
+      "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzccj/7507.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.258Z"
     },
     {
       "id": "df4a611e904d481a",
@@ -374,7 +465,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzcht/7274.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.258Z"
     },
     {
       "id": "b3c3d82624943d0d",
@@ -387,7 +478,7 @@
       "sourceType": "官方",
       "url": "http://www.bjsjs.gov.cn/sjsggzy/jyxxzcht/7273.jhtml",
       "confidence": "auto",
-      "capturedAt": "2026-12-23T06:20:47.300Z"
+      "capturedAt": "2026-12-24T06:29:48.258Z"
     }
   ]
 }
